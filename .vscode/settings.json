@@ -9,5 +9,6 @@
             "systemId": "schemas/STLP10BatchType.xsd"
         }
 	],
-	"editor.insertSpaces": false
+	"editor.insertSpaces": false,
+	"xml.workspaceIndex.enabled": true
 }

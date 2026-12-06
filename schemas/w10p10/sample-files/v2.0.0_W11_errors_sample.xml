@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<STLW10P10Batch xmlns="https://stlouis-mo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://stlouis-mo.gov/ /schemas/w10p10/STLW10P10BatchType.xsd">
+<STLW10P10Batch xmlns="https://stlouis-mo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://stlouis-mo.gov/ ../STLW10P10BatchType.xsd">
   <BatchHeader>
     <SubmitterName>STLCOR Payroll Services LLC</SubmitterName>
     <SubmitterAccountIdentifier>BF00003-0</SubmitterAccountIdentifier>

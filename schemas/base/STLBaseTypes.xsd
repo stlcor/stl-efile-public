@@ -40,11 +40,23 @@
 		<xsd:restriction base="xsd:nonNegativeInteger"/>
 	</xsd:simpleType>
 	
+	<!-- Decimal Type -->
+	<xsd:simpleType name="DecimalType">
+		<xsd:annotation>
+			<xsd:documentation>
+				Base type for a two-digit decimal typically used by fields containing dollar amounts of positive, negative, or zero.
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:decimal">
+			<xsd:fractionDigits value="2"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
 	<!-- Decimal Non-Negative Type -->
 	<xsd:simpleType name="DecimalNNType">
 		<xsd:annotation>
 			<xsd:documentation>
-				Base type for a non-negative two-digit decimal typically used by fields containing dollar amounts.
+				Base type for a non-negative two-digit decimal typically used by fields containing dollar amounts of a positive or zero value.
 			</xsd:documentation>
 		</xsd:annotation>
 		<xsd:restriction base="xsd:decimal">
@@ -64,6 +76,7 @@
 					<li>STLP10: Payroll Expense Tax Return</li>
 					<li>STLW10PEO: Professional Employer Organization W-10 Return and Subsidiary Report</li>
 					<li>STLP10PEO: Professional Employer Organization P-10 Return and Subsidiary Report</li>
+					<li>STLE1: Individual Earnings Tax Return</li>
 				</ul>
 			</xsd:documentation>
 		</xsd:annotation>
@@ -73,6 +86,7 @@
 			<xsd:enumeration value="STLP10"/>
 			<xsd:enumeration value="STLW10PEO"/>
 			<xsd:enumeration value="STLP10PEO"/>
+			<xsd:enumeration value="STLE1"/>
 		</xsd:restriction>
 	</xsd:simpleType>
 
@@ -853,6 +867,42 @@
 		</xsd:sequence>
 	</xsd:complexType>
 
+	<!-- Calendar Year Date Type -->
+	<xsd:simpleType name="CalendarYearDateType">
+		<xsd:annotation>
+			<xsd:documentation>
+				Base type for the end date of a calendar year. Valid dates are December 31st of any year in YYYY-MM-DD format.
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:date">
+			<xsd:pattern value="[1-9][0-9]{3}\-12\-31"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<!-- Fiscal Period Begin Date Type -->
+	<xsd:simpleType name="FiscalPeriodBeginDateType">
+		<xsd:annotation>
+			<xsd:documentation>
+				Base type for the start date of a fiscal period in YYYY-MM-DD format.
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:date">
+			<xsd:minInclusive value="1954-03-01"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<!-- Fiscal Period End Date Type -->
+	<xsd:simpleType name="FiscalPeriodEndDateType">
+		<xsd:annotation>
+			<xsd:documentation>
+				Base type for the end date of a fiscal period in YYYY-MM-DD format.
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:date">
+			<xsd:minInclusive value="1954-03-02"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
 	<!-- Quarter End Date Type -->
 	<xsd:simpleType name="QuarterEndDateType">
 		<xsd:annotation>
@@ -868,6 +918,30 @@
 		</xsd:annotation>
 		<xsd:restriction base="xsd:date">
 			<xsd:pattern value="[1-9][0-9]{3}\-((03\-31)|(06\-30)|(09\-30)|(12\-31))"/>
+		</xsd:restriction>
+	</xsd:simpleType>
+
+	<!-- Business Organization Type -->
+	<xsd:simpleType name="BusinessOrganizationType">
+		<xsd:annotation>
+			<xsd:documentation>
+				Base type for the type of business organization:
+				<dl>
+					<dt>E2</dt>
+					<dd>An individual business type, such as a contractor, sole proprietor, gig worker, 1099-NEC recipient, or other self-employed person. This business type generally reports its income on Schedule C of IRS Form 1040.</dd>
+
+					<dt>E3</dt>
+					<dd>A partnership business type. This business type generally reports its income on IRS Form 1065.</dd>
+
+					<dt>E4</dt>
+					<dd>A corporation or S-corp business type. This business type generally reports its income on IRS Form 1120 or 1120-S.</dd>
+				</dl>
+			</xsd:documentation>
+		</xsd:annotation>
+		<xsd:restriction base="xsd:string">
+			<xsd:enumeration value="E2"/>
+			<xsd:enumeration value="E3"/>
+			<xsd:enumeration value="E4"/>
 		</xsd:restriction>
 	</xsd:simpleType>
 
