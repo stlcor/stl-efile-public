@@ -1,0 +1,63 @@
+# On-demand mirror of stlcor/stl-efile -> stlcor/stl-efile-public.
+# Pushes all branches and tags. With "prune" on, branches/tags that no
+# longer exist in the source are deleted from the mirror.
+
+name: Mirror to stl-efile-public
+
+on:
+  workflow_dispatch:
+    inputs:
+      prune:
+        description: "Delete branches/tags in the mirror that don't exist in the source"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-to-public
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    # The workflow file gets mirrored too; this keeps it from running there.
+    if: github.repository == 'stlcor/stl-efile'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone source (bare)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone --bare \
+            "https://x-access-token:${GH_TOKEN}@github.com/stlcor/stl-efile.git" \
+            source.git
+
+      - name: Configure SSH deploy key
+        env:
+          MIRROR_DEPLOY_KEY: ${{ secrets.MIRROR_DEPLOY_KEY }}
+        run: |
+          if [ -z "$MIRROR_DEPLOY_KEY" ]; then
+            echo "::error::MIRROR_DEPLOY_KEY secret is not set"; exit 1
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$MIRROR_DEPLOY_KEY" > ~/.ssh/mirror_key
+          chmod 600 ~/.ssh/mirror_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts
+
+      - name: Push to mirror
+        working-directory: source.git
+        env:
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/mirror_key -o IdentitiesOnly=yes
+          PRUNE: ${{ inputs.prune }}
+        run: |
+          args=(--force)
+          [ "$PRUNE" = "true" ] && args+=(--prune)
+          # Explicit refspecs (not --mirror) so GitHub's read-only refs/pull/* are skipped.
+          git push "${args[@]}" git@github.com:stlcor/stl-efile-public.git \
+            'refs/heads/*:refs/heads/*' \
+            'refs/tags/*:refs/tags/*'
+
+      - name: Clean up key
+        if: always()
+        run: rm -f ~/.ssh/mirror_key
