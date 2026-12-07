@@ -1,0 +1,2380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<STLW10P10Batch xmlns="https://stlouis-mo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://stlouis-mo.gov/ ../STLW10P10BatchType.xsd">
+  <BatchHeader>
+    <SubmitterName>Bulk Filer Test 1207-01</SubmitterName>
+    <SubmitterAccountIdentifier>BF00003-4</SubmitterAccountIdentifier>
+    <SubmitterContact>
+      <ContactName>Nicholas Findley</ContactName>
+      <ContactEmailAddress>CORIT@stlouis-mo.gov</ContactEmailAddress>
+    </SubmitterContact>
+    <TotalItems>100</TotalItems>
+    <AmountDueTotal>136782.90</AmountDueTotal>
+    <RemittanceTotal>136055.70</RemittanceTotal>
+  </BatchHeader>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>917246735</AccountIdentifier>
+      <BusinessName>Nolan-Dowell</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>703 FERNWOOD TER</StreetAddress1>
+          <City>LAKE SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63367</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1177.36</AmountDue>
+      <Remittance>1177.36</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>316212247</AccountIdentifier>
+      <BusinessName>Larkin-Berge</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5467 NOTTINGHAM AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63109</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>795.49</AmountDue>
+      <Remittance>795.49</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>485624941</AccountIdentifier>
+      <BusinessName>Hilll-Prosacco</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2542 RANDOLPH ST</StreetAddress1>
+          <City>ALTON</City>
+          <State>IL</State>
+          <ZIPCode>62002</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>813.96</AmountDue>
+      <Remittance>813.96</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>853366273</AccountIdentifier>
+      <BusinessName>Bailey Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1153 LOLA ST</StreetAddress1>
+          <City>GRANITE CITY</City>
+          <State>IL</State>
+          <ZIPCode>62040</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Frederick Beer</ContactName>
+        <ContactEmailAddress>frederick.beer@bailey.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(644) 385-4751</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>779.58</AmountDue>
+      <Remittance>740.60</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>747952143</AccountIdentifier>
+      <BusinessName>Vandervort, Ziemann and Towne</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1524 COLUMBIA RD</StreetAddress1>
+          <City>DUPO</City>
+          <State>IL</State>
+          <ZIPCode>62239</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1117.00</AmountDue>
+      <Remittance>1117.00</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>850626140</AccountIdentifier>
+      <BusinessName>Fritsch, Marks and Senger</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4825 KOSSUTH AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63115</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>8382.46</AmountDue>
+      <Remittance>8382.46</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>53332563946</AccountIdentifier>
+      <BusinessName>Macejkovic, Maggio and Maggio</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>114 MARBLE CROSSING DR</StreetAddress1>
+          <City>WENTZVILLE</City>
+          <State>MO</State>
+          <ZIPCode>63385</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>520.60</AmountDue>
+      <Remittance>520.60</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>824081379</AccountIdentifier>
+      <BusinessName>Pfannerstill, Koss and Barrows</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4248 S 37TH ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63116</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1543.39</AmountDue>
+      <Remittance>1543.39</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>865100860</AccountIdentifier>
+      <BusinessName>Klein-Muller</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>251 REGENCY PARK DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>IL</State>
+          <ZIPCode>62269</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Reece Quan</ContactName>
+        <ContactEmailAddress>reece.quan@kleinmuller.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>36.51</AmountDue>
+      <Remittance>36.51</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>230990046</AccountIdentifier>
+      <BusinessName>Hudson-Morar</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1149 MARSH AVE</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63011</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>4986.10</AmountDue>
+      <Remittance>4836.51</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>232854704</AccountIdentifier>
+      <BusinessName>Robel-Stokes</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3429 REX AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63114</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>990.59</AmountDue>
+      <Remittance>990.59</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>275350494</AccountIdentifier>
+      <BusinessName>Shanahan PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>11933 RANDY DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>178.66</AmountDue>
+      <Remittance>178.66</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>95838748122</AccountIdentifier>
+      <BusinessName>Lobster-Bahringer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>442 GREENSTONE DR</StreetAddress1>
+          <City>CHESTERFIELD</City>
+          <State>MO</State>
+          <ZIPCode>63017</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>4862.91</AmountDue>
+      <Remittance>4862.91</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>064458385</AccountIdentifier>
+      <BusinessName>Collier, Sucher and Ferry</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>130 S   OVERBROOK DR</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63301</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Joany Klein</ContactName>
+        <ContactEmailAddress>joany.klein@collier.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3465.86</AmountDue>
+      <Remittance>3465.86</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>62069998388</AccountIdentifier>
+      <BusinessName>Bartell Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5720 WHITE PINE DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63129</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2592.66</AmountDue>
+      <Remittance>2592.66</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>260015026</AccountIdentifier>
+      <BusinessName>Prohaska, Will and Schaefer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2009 VICTORY WAY LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63138</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Reed Brekke</ContactName>
+        <ContactEmailAddress>reed.brekke@prohaska.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1775.01</AmountDue>
+      <Remittance>1775.01</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>365528796</AccountIdentifier>
+      <BusinessName>Haag and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4356 COLLEGE AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63107</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1836.68</AmountDue>
+      <Remittance>1836.68</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>947823841</AccountIdentifier>
+      <BusinessName>Heller-Wisoky</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3244 WATSON RD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63139</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1119.75</AmountDue>
+      <Remittance>1119.75</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>10897949612</AccountIdentifier>
+      <BusinessName>Mohr, Lobster and Nikolaus</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9103 DELPHINE AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63114</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Alexandrine Leannon</ContactName>
+        <ContactEmailAddress>alexandrine.leannon@mohr.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1980.48</AmountDue>
+      <Remittance>1980.48</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>62202804345</AccountIdentifier>
+      <BusinessName>West PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>293 ELM AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63122</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Allison Nusbaum</ContactName>
+        <ContactEmailAddress>allison.nusbaum@west.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3543.70</AmountDue>
+      <Remittance>3543.70</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>318391239</AccountIdentifier>
+      <BusinessName>Stoltenberg-Considine</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>16763 EAGLE BLUFF CT</StreetAddress1>
+          <City>CHESTERFIELD</City>
+          <State>MO</State>
+          <ZIPCode>63005</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>89.62</AmountDue>
+      <Remittance>86.93</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>452274659</AccountIdentifier>
+      <BusinessName>Jakubowski, Bruen and Muller</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7009 ROHN DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63121</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Vivien Schiller</ContactName>
+        <ContactEmailAddress>vivien.schiller@jakubowski.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(212) 568-4670</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3803.95</AmountDue>
+      <Remittance>3651.79</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>051727743</AccountIdentifier>
+      <BusinessName>Lynch Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2004 BAINBRIDGE DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63133</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1459.83</AmountDue>
+      <Remittance>1459.83</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>859053629</AccountIdentifier>
+      <BusinessName>Gaylord, Mayer and Littel</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>8240 OLD MORO RD</StreetAddress1>
+          <City>MORO</City>
+          <State>IL</State>
+          <ZIPCode>62021</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Christian Marvin</ContactName>
+        <ContactEmailAddress>christian.marvin@gaylord.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>332.32</AmountDue>
+      <Remittance>332.32</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>901677186</AccountIdentifier>
+      <BusinessName>Goyette, Cummerata and Ryan</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>11009 HAGEMANN RD</StreetAddress1>
+          <City>LEBANON</City>
+          <State>IL</State>
+          <ZIPCode>62254</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Verner Hane</ContactName>
+        <ContactEmailAddress>verner.hane@goyette.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>691.56</AmountDue>
+      <Remittance>691.56</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>262820207</AccountIdentifier>
+      <BusinessName>Adams and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2701 OLD FREEBURG RD</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62220</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1302.80</AmountDue>
+      <Remittance>1302.80</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>435806072</AccountIdentifier>
+      <BusinessName>Crooks Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9445 ARDMORE DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63137</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>321.41</AmountDue>
+      <Remittance>321.41</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>627052582</AccountIdentifier>
+      <BusinessName>Gutmann, Rippin and Parisian</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1415 MCCAUSLAND AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63117</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3234.96</AmountDue>
+      <Remittance>3234.96</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>166083523</AccountIdentifier>
+      <BusinessName>Harvey PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2541 HEMLOCK AVE</StreetAddress1>
+          <City>GRANITE CITY</City>
+          <State>IL</State>
+          <ZIPCode>62040</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1180.98</AmountDue>
+      <Remittance>1180.98</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>414141436</AccountIdentifier>
+      <BusinessName>Doyle-Fay</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6508 DEVONHURST DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63129</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Ara Mayert</ContactName>
+        <ContactEmailAddress>ara.mayert@doylefay.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1877.92</AmountDue>
+      <Remittance>1877.92</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>829593478</AccountIdentifier>
+      <BusinessName>Rath Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>122 ST PAUL DR</StreetAddress1>
+          <City>CAHOKIA</City>
+          <State>IL</State>
+          <ZIPCode>62206</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>37.60</AmountDue>
+      <Remittance>37.60</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>510542008</AccountIdentifier>
+      <BusinessName>Stark, Sauer and Stanton</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>12626 WHISPERING HILLS LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63146</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Dayana Queepers</ContactName>
+        <ContactEmailAddress>dayana.queepers@stark.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3133.32</AmountDue>
+      <Remittance>3133.32</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>599432302</AccountIdentifier>
+      <BusinessName>Jacobson-Mills</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>764 N 37TH ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62205</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Julio Hermann</ContactName>
+        <ContactEmailAddress>julio.hermann@jacobsonmills.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>198.08</AmountDue>
+      <Remittance>198.08</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>209915790</AccountIdentifier>
+      <BusinessName>Balistreri and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2784 DUNVEGAN DR</StreetAddress1>
+          <City>DARDENNE PRAIRIE</City>
+          <State>MO</State>
+          <ZIPCode>63368</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Mavis Kunde</ContactName>
+        <ContactEmailAddress>mavis.kunde@balistreri.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>45.23</AmountDue>
+      <Remittance>45.23</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>420434083</AccountIdentifier>
+      <BusinessName>Walter, Boyle and Morissette</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7566 PARKDALE AVE</StreetAddress1>
+          <StreetAddress2>APT 1W</StreetAddress2>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63105</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2988.56</AmountDue>
+      <Remittance>2988.56</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>362031382</AccountIdentifier>
+      <BusinessName>Littel, Casper and Lockman</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>8475 KATHERINE AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63121</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Cielo Mann</ContactName>
+        <ContactEmailAddress>cielo.mann@littel.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>216.41</AmountDue>
+      <Remittance>216.41</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>654149274</AccountIdentifier>
+      <BusinessName>Sporer-Considine</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2200 TOWNE SQUARE DR</StreetAddress1>
+          <City>DARDENNE PRAIRIE</City>
+          <State>MO</State>
+          <ZIPCode>63368</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>195.71</AmountDue>
+      <Remittance>195.71</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>072382886</AccountIdentifier>
+      <BusinessName>Wyman LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4833 GREER AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63115</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2386.56</AmountDue>
+      <Remittance>2243.36</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>05358461150</AccountIdentifier>
+      <BusinessName>Sauer LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>12181 WESTWARD DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63146</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Zion Fritsch</ContactName>
+        <ContactEmailAddress>zion.fritsch@sauer.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1191.07</AmountDue>
+      <Remittance>1191.07</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>169138400</AccountIdentifier>
+      <BusinessName>Bechtelar, Quizno and King</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6 WINDRUSH CT</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Jace Kunde</ContactName>
+        <ContactEmailAddress>jace.kunde@bechtelar.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>26.16</AmountDue>
+      <Remittance>26.16</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>999123747</AccountIdentifier>
+      <BusinessName>Ryan-Ferguson</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>169 NEW HOLLAND DR</StreetAddress1>
+          <City>CHESTERFIELD</City>
+          <State>MO</State>
+          <ZIPCode>63017</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Maryam Hand</ContactName>
+        <ContactEmailAddress>maryam.hand@ryanferguson.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(915) 530-5569</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>451.58</AmountDue>
+      <Remittance>451.58</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>488148348</AccountIdentifier>
+      <BusinessName>Splorp, Von and Hintz</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>12 WARSON DOWNS RD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2043.36</AmountDue>
+      <Remittance>2043.36</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>141405894</AccountIdentifier>
+      <BusinessName>Quizno, Zimmer and Heidenreich</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>12715 HEZEL LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2259.02</AmountDue>
+      <Remittance>2236.42</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>166603843</AccountIdentifier>
+      <BusinessName>Rumble, Fritsch and Dickinson</BusinessName>
+      <Address>
+        <CanadaAddress>
+          <StreetAddress1>2 ROBILLARD RUE</StreetAddress1>
+          <City>GATINEAU</City>
+          <Province>QC</Province>
+          <CanadaPostalCode>J8P 6Y1</CanadaPostalCode>
+        </CanadaAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>523.16</AmountDue>
+      <Remittance>523.16</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>944854798</AccountIdentifier>
+      <BusinessName>Tillman-Carter</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>34 HELEN CT</StreetAddress1>
+          <City>CAHOKIA</City>
+          <State>IL</State>
+          <ZIPCode>62206</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>824.36</AmountDue>
+      <Remittance>824.36</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>059866078</AccountIdentifier>
+      <BusinessName>Price PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1819 RIVERCROFT CT</StreetAddress1>
+          <City>ST PAUL</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1245.95</AmountDue>
+      <Remittance>1245.95</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>831865825</AccountIdentifier>
+      <BusinessName>Schmidt, Fadel and Oliver</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>400 SAINT GEMMA DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Consuelo Green</ContactName>
+        <ContactEmailAddress>consuelo.green@schmidt.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(432) 541-7454</PhoneNumber>
+          <PhoneNumberExtension>x8765</PhoneNumberExtension>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>454.11</AmountDue>
+      <Remittance>454.11</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>693714169</AccountIdentifier>
+      <BusinessName>Hickle-Crooks</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3257 N 19TH ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63107</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>66.65</AmountDue>
+      <Remittance>66.65</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>375390774</AccountIdentifier>
+      <BusinessName>Waelchi and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>14620 MILL SPRING CT</StreetAddress1>
+          <City>CHESTERFIELD</City>
+          <State>MO</State>
+          <ZIPCode>63017</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Rollin Simonis</ContactName>
+        <ContactEmailAddress>rollin.simonis@waelchi.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>786.41</AmountDue>
+      <Remittance>786.41</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>664107012</AccountIdentifier>
+      <BusinessName>Bradtke-Friesen</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1089 PINECONE TRL</StreetAddress1>
+          <City>FLORISSANT</City>
+          <State>MO</State>
+          <ZIPCode>63031</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>298.85</AmountDue>
+      <Remittance>298.85</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>329216619</AccountIdentifier>
+      <BusinessName>Russel, Gerlach and Bonk</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1013 TIMBER BLUFF DR</StreetAddress1>
+          <City>WENTZVILLE</City>
+          <State>MO</State>
+          <ZIPCode>63385</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>474.44</AmountDue>
+      <Remittance>474.44</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>726149542</AccountIdentifier>
+      <BusinessName>Kerluke and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7108 FIELD AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63116</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>115.96</AmountDue>
+      <Remittance>113.64</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>643110655</AccountIdentifier>
+      <BusinessName>Murray-Ward</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>121 LORENA AVE</StreetAddress1>
+          <City>WOOD RIVER</City>
+          <State>IL</State>
+          <ZIPCode>62095</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1964.55</AmountDue>
+      <Remittance>1964.55</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>079394261</AccountIdentifier>
+      <BusinessName>Lakin Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>605 LILAC AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63119</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1263.58</AmountDue>
+      <Remittance>1263.58</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>81821439200</AccountIdentifier>
+      <BusinessName>Hayes-Beatty</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1729 MICHAELWOOD CT</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63303</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1116.36</AmountDue>
+      <Remittance>1116.36</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>722226583</AccountIdentifier>
+      <BusinessName>Stoltenberg and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2317 FIRESTONE CT</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63303</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>4249.91</AmountDue>
+      <Remittance>4164.91</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>921465535</AccountIdentifier>
+      <BusinessName>Tromp and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2071 GOOSE LAKE RD</StreetAddress1>
+          <City>SAUGET</City>
+          <State>IL</State>
+          <ZIPCode>62206</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1290.43</AmountDue>
+      <Remittance>1290.43</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>117101109</AccountIdentifier>
+      <BusinessName>Kemmer Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>322 TYNDALE DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Timothy Dare</ContactName>
+        <ContactEmailAddress>timothy.dare@kemmer.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(602) 468-3472</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1479.64</AmountDue>
+      <Remittance>1479.64</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>551409759</AccountIdentifier>
+      <BusinessName>Davis LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>257 ROYALLTRAIL LN</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63368</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2405.16</AmountDue>
+      <Remittance>2405.16</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>952859636</AccountIdentifier>
+      <BusinessName>Kassulke, Applebee and Dare</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>920 OAKGROVE PARK CT</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63021</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>192.99</AmountDue>
+      <Remittance>192.99</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>741100054</AccountIdentifier>
+      <BusinessName>Bean-Boyle</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1133 GULFSTREAM WAY</StreetAddress1>
+          <City>MASCOUTAH</City>
+          <State>IL</State>
+          <ZIPCode>62258</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>4364.50</AmountDue>
+      <Remittance>4364.50</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>627820353</AccountIdentifier>
+      <BusinessName>Pollich LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>114 DEER MEADOWS CT</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63011</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>501.69</AmountDue>
+      <Remittance>501.69</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>754825309</AccountIdentifier>
+      <BusinessName>Bode Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4920 PIERCE LN</StreetAddress1>
+          <City>GODFREY</City>
+          <State>IL</State>
+          <ZIPCode>62035</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>152.11</AmountDue>
+      <Remittance>152.11</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>822732769</AccountIdentifier>
+      <BusinessName>Cremin, Hilll and Rice</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>83 E ALLISON AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63119</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Maddison Kris</ContactName>
+        <ContactEmailAddress>maddison.kris@cremin.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>479.11</AmountDue>
+      <Remittance>479.11</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>371632134</AccountIdentifier>
+      <BusinessName>Gottlieb-Marvin</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4448 FARLIN AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63115</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>554.73</AmountDue>
+      <Remittance>554.73</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>735321274</AccountIdentifier>
+      <BusinessName>Dawdy Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4318 N 1ST ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63147</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Hallie Torphy</ContactName>
+        <ContactEmailAddress>hallie.torphy@dawdy.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(297) 213-8017</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>122.22</AmountDue>
+      <Remittance>122.22</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>091244864</AccountIdentifier>
+      <BusinessName>Jacobi PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>626 SARAWOOD LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Kamille Bogan</ContactName>
+        <ContactEmailAddress>kamille.bogan@jacobi.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(869) 422-9870</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>85.08</AmountDue>
+      <Remittance>85.08</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>362660647</AccountIdentifier>
+      <BusinessName>Johns LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6342 JACKSON AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63134</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>897.47</AmountDue>
+      <Remittance>870.54</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>197956644</AccountIdentifier>
+      <BusinessName>Zulauf, Ondricka and Wisoky</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5143 RIDGE AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63113</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Talia Miller</ContactName>
+        <ContactEmailAddress>talia.miller@zulauf.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1681.20</AmountDue>
+      <Remittance>1681.20</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>512378864</AccountIdentifier>
+      <BusinessName>Schulist Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2338 TIMBER RIDGE RD</StreetAddress1>
+          <City>ST JACOB</City>
+          <State>IL</State>
+          <ZIPCode>62281</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>675.80</AmountDue>
+      <Remittance>675.80</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>316206633</AccountIdentifier>
+      <BusinessName>Kshlerin LLC</BusinessName>
+      <Address>
+        <CanadaAddress>
+          <StreetAddress1>8 SILVER MAPLE CRT</StreetAddress1>
+          <StreetAddress2>1103</StreetAddress2>
+          <City>BRAMPTON</City>
+          <Province>ON</Province>
+          <CanadaPostalCode>L6T 4N6</CanadaPostalCode>
+        </CanadaAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>160.41</AmountDue>
+      <Remittance>160.41</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>024938592</AccountIdentifier>
+      <BusinessName>Muller, Young and Littel</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6698 WINDING CREEK WAY</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63129</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Alphonso Volkman</ContactName>
+        <ContactEmailAddress>alphonso.volkman@muller.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(741) 517-2448</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>501.27</AmountDue>
+      <Remittance>501.27</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>757279134</AccountIdentifier>
+      <BusinessName>Lindgren, Zieme and Predovic</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5514 DANTONAIRE PL</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63128</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2246.18</AmountDue>
+      <Remittance>2246.18</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>518639659</AccountIdentifier>
+      <BusinessName>Kertzmann-Wiza</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>31 JACOBS CT E</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63376</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>927.20</AmountDue>
+      <Remittance>927.20</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>336216072</AccountIdentifier>
+      <BusinessName>Mante, Krimple and Kessler</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>717 RABBIT RUN DR</StreetAddress1>
+          <City>WENTZVILLE</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Alivia Gardener</ContactName>
+        <ContactEmailAddress>alivia.gardener@mante.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2978.26</AmountDue>
+      <Remittance>2978.26</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>447234791</AccountIdentifier>
+      <BusinessName>Jast LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4571 EVANS AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63113</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Heloise Wilkinson</ContactName>
+        <ContactEmailAddress>heloise.wilkinson@jast.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(492) 527-6058</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1023.78</AmountDue>
+      <Remittance>1023.78</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>252662434</AccountIdentifier>
+      <BusinessName>Davis-Marks</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4729 HEIDELBERG AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2044.84</AmountDue>
+      <Remittance>2044.84</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>253519873</AccountIdentifier>
+      <BusinessName>Marvin Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>413 W LAUREL ST</StreetAddress1>
+          <City>MILLSTADT</City>
+          <State>IL</State>
+          <ZIPCode>62260</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>386.65</AmountDue>
+      <Remittance>386.65</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>889122085</AccountIdentifier>
+      <BusinessName>Grimes, Koelpin and Legros</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>620 BARKLEY ST</StreetAddress1>
+          <City>GRANITE CITY</City>
+          <State>IL</State>
+          <ZIPCode>62040</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Raul Ferguson</ContactName>
+        <ContactEmailAddress>raul.ferguson@grimes.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2439.87</AmountDue>
+      <Remittance>2439.87</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>811003212</AccountIdentifier>
+      <BusinessName>Murazik-Wilderman</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3512 PRINCE RD</StreetAddress1>
+          <City>ALTON</City>
+          <State>IL</State>
+          <ZIPCode>62002</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1935.64</AmountDue>
+      <Remittance>1916.28</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>017391031</AccountIdentifier>
+      <BusinessName>Effertz and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9914 BLACK PEARL CT</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Fatima Ortiz</ContactName>
+        <ContactEmailAddress>fatima.ortiz@effertz.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>60.90</AmountDue>
+      <Remittance>60.90</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>24743009917</AccountIdentifier>
+      <BusinessName>Walker Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1901 WILLIAMSTOWN DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63376</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Karine Collier</ContactName>
+        <ContactEmailAddress>karine.collier@walker.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>920.78</AmountDue>
+      <Remittance>920.78</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>232640811</AccountIdentifier>
+      <BusinessName>Osinski-Hermiston</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2215 N 51ST ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62204</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3.30</AmountDue>
+      <Remittance>3.30</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>92760466371</AccountIdentifier>
+      <BusinessName>Douglas, West and Mayer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>85 AUGUSTA DR</StreetAddress1>
+          <City>HIGHLAND</City>
+          <State>IL</State>
+          <ZIPCode>62249</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>3862.62</AmountDue>
+      <Remittance>3862.62</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>353566482</AccountIdentifier>
+      <BusinessName>Wintheiser Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3204 PURE ST</StreetAddress1>
+          <City>ST PETERS</City>
+          <State>MO</State>
+          <ZIPCode>63376</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Merritt Marks</ContactName>
+        <ContactEmailAddress>merritt.marks@wintheiser.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2443.49</AmountDue>
+      <Remittance>2370.18</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>32505730521</AccountIdentifier>
+      <BusinessName>Windler-Bernhard</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>37 FAIR OAKS DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63124</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>264.39</AmountDue>
+      <Remittance>264.39</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>810989309</AccountIdentifier>
+      <BusinessName>Collier-Kovacek</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>208 WILLIAM ST</StreetAddress1>
+          <City>HIGHLAND</City>
+          <State>IL</State>
+          <ZIPCode>62249</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>698.75</AmountDue>
+      <Remittance>698.75</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>088157327</AccountIdentifier>
+      <BusinessName>Rippin-Greenholt</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>8743 MACKENZIE RD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Hadley Field</ContactName>
+        <ContactEmailAddress>hadley.field@rippingreenholt.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>760.03</AmountDue>
+      <Remittance>760.03</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>893100845</AccountIdentifier>
+      <BusinessName>VonRueden Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>949 HANNAFIELD CT</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63021</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Reva Kertzmann</ContactName>
+        <ContactEmailAddress>reva.kertzmann@vonrueden.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2044.30</AmountDue>
+      <Remittance>2044.30</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>935135150</AccountIdentifier>
+      <BusinessName>Greenholt LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>132 JAMIE CIR</StreetAddress1>
+          <City>WEST ALTON</City>
+          <State>MO</State>
+          <ZIPCode>63386</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2710.97</AmountDue>
+      <Remittance>2710.97</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>297076738</AccountIdentifier>
+      <BusinessName>Rutherford, Crist and Quapp</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1005 PLUMMER DR</StreetAddress1>
+          <City>EDWARDSVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62025</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>61.72</AmountDue>
+      <Remittance>59.86</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>432246652</AccountIdentifier>
+      <BusinessName>Bode, Renner and Denny</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>331 CENTERFIELD DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>417.92</AmountDue>
+      <Remittance>417.92</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>138989046</AccountIdentifier>
+      <BusinessName>DuBuque LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1717 PRESTON CENTRE DR</StreetAddress1>
+          <City>FENTON</City>
+          <State>MO</State>
+          <ZIPCode>63026</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>2191.32</AmountDue>
+      <Remittance>2191.32</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>870756291</AccountIdentifier>
+      <BusinessName>Nusbaum-Cartwright</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>8081 Orion St</StreetAddress1>
+          <City>Detroit</City>
+          <State>MI</State>
+          <ZIPCode>48234</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>1528.25</AmountDue>
+      <Remittance>1528.25</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>727203912</AccountIdentifier>
+      <BusinessName>Heathcote-Baumbach</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5027 DEWEY AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63116</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Cynthia McCullough</ContactName>
+        <ContactEmailAddress>cynthia.mccullough@heathcotebaumbach.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>87.40</AmountDue>
+      <Remittance>86.52</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>682806153</AccountIdentifier>
+      <BusinessName>Langworth-Jacobi</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>705 VASSAR DR</StreetAddress1>
+          <City>EDWARDSVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62025</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>166.24</AmountDue>
+      <Remittance>157.92</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>135135804</AccountIdentifier>
+      <BusinessName>Zimmermann and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>702 FAIRVIEW AVE</StreetAddress1>
+          <City>ALTON</City>
+          <State>IL</State>
+          <ZIPCode>62002</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>892.52</AmountDue>
+      <Remittance>892.52</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>65796582588</AccountIdentifier>
+      <BusinessName>Grady, Thiel and Hane</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>16 GEMSTONE DR</StreetAddress1>
+          <City>MILLSTADT</City>
+          <State>IL</State>
+          <ZIPCode>62260</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>963.13</AmountDue>
+      <Remittance>963.13</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>716591860</AccountIdentifier>
+      <BusinessName>Kris-Jast</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5113 STATEN DR</StreetAddress1>
+          <City>GODFREY</City>
+          <State>IL</State>
+          <ZIPCode>62035</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>949.70</AmountDue>
+      <Remittance>949.70</Remittance>
+    </ReturnLiability>
+  </STLW11>
+  <STLW11>
+    <ReturnHeader>
+      <AccountIdentifier>577867438</AccountIdentifier>
+      <BusinessName>Schuster PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>11939 HOMESTEAD AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63138</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <AmountDue>877.89</AmountDue>
+      <Remittance>877.89</Remittance>
+    </ReturnLiability>
+  </STLW11>
+</STLW10P10Batch>

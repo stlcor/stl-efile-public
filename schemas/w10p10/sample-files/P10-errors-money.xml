@@ -1,0 +1,3004 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<STLW10P10Batch xmlns="https://stlouis-mo.gov/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://stlouis-mo.gov/ ../STLW10P10BatchType.xsd">
+  <BatchHeader>
+    <SubmitterName>Bulk Filer Test 1207-01</SubmitterName>
+    <SubmitterAccountIdentifier>BF00003-4</SubmitterAccountIdentifier>
+    <SubmitterContact>
+      <ContactName>Nicholas Findley</ContactName>
+      <ContactEmailAddress>CORIT@stlouis-mo.gov</ContactEmailAddress>
+    </SubmitterContact>
+    <TotalItems>100</TotalItems>
+    <AmountDueTotal>68210.47</AmountDueTotal>
+    <RemittanceTotal>67866.76</RemittanceTotal>
+  </BatchHeader>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>915998955</AccountIdentifier>
+      <BusinessName>Crist, Roberts and Wolff</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>36 WOODLAWN DR</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63301</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>162277.50</TaxablePayroll>
+      <GrossTaxDue>811.38</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>811.38</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>811.38</AmountDue>
+      <Remittance>795.15</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>809726855</AccountIdentifier>
+      <BusinessName>Bergstrom-Ward</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9245 EDNA ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63137</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>387080.20</TaxablePayroll>
+      <GrossTaxDue>1935.40</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1935.40</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1935.40</AmountDue>
+      <Remittance>1935.40</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>299727482</AccountIdentifier>
+      <BusinessName>Cruickshank, Spinka and Hamill</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9823 MACKENZIE RD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>148623.80</TaxablePayroll>
+      <GrossTaxDue>743.11</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>743.11</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>743.11</AmountDue>
+      <Remittance>743.11</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>361732319</AccountIdentifier>
+      <BusinessName>Barrel-Bahringer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>15 SANDRINGHAM LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63135</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Rashad Krimple</ContactName>
+        <ContactEmailAddress>rashad.krimple@barrelbahringer.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>144549.30</TaxablePayroll>
+      <GrossTaxDue>722.74</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>722.74</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>722.74</AmountDue>
+      <Remittance>722.74</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>924341801</AccountIdentifier>
+      <BusinessName>Benihana Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>10 EMERALD TE</StreetAddress1>
+          <City>SWANSEA</City>
+          <State>IL</State>
+          <ZIPCode>62226</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>180329.20</TaxablePayroll>
+      <GrossTaxDue>901.64</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>901.64</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>901.64</AmountDue>
+      <Remittance>901.64</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>101900467</AccountIdentifier>
+      <BusinessName>Koch and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>62 TEALWOOD DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Mozell Benihana</ContactName>
+        <ContactEmailAddress>mozell.benihana@koch.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(907) 560-1044</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>285757.20</TaxablePayroll>
+      <GrossTaxDue>1428.78</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1428.78</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1428.78</AmountDue>
+      <Remittance>1428.78</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>233925695</AccountIdentifier>
+      <BusinessName>Larkin PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7441 LYNN AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63130</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>131804.20</TaxablePayroll>
+      <GrossTaxDue>659.02</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>659.02</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>659.02</AmountDue>
+      <Remittance>639.24</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>745369576</AccountIdentifier>
+      <BusinessName>Kuhic-Crona</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>402 HUNTERS WOOD CT</StreetAddress1>
+          <City>GROVER</City>
+          <State>MO</State>
+          <ZIPCode>63040</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Hermann Schaden</ContactName>
+        <ContactEmailAddress>hermann.schaden@kuhiccrona.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>180125.70</TaxablePayroll>
+      <GrossTaxDue>900.62</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>900.62</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>900.62</AmountDue>
+      <Remittance>900.62</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>967178290</AccountIdentifier>
+      <BusinessName>Reinger, Casper and Green</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>17 LEE CT</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63301</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>4024.80</TaxablePayroll>
+      <GrossTaxDue>20.12</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>20.12</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>20.12</AmountDue>
+      <Remittance>20.12</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>821791880</AccountIdentifier>
+      <BusinessName>Kertzmann Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>391 UPPER MEADOW LN</StreetAddress1>
+          <City>ST PETERS</City>
+          <State>MO</State>
+          <ZIPCode>63304</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Jett Mante</ContactName>
+        <ContactEmailAddress>jett.mante@kertzmann.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(894) 422-6648</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>47785.30</TaxablePayroll>
+      <GrossTaxDue>238.92</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>238.92</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>238.92</AmountDue>
+      <Remittance>238.92</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>693194895</AccountIdentifier>
+      <BusinessName>Schmitt, Jones and Sporer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>595 ARROW LN</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Joanie Denny</ContactName>
+        <ContactEmailAddress>joanie.denny@schmitt.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>40741.00</TaxablePayroll>
+      <GrossTaxDue>203.70</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>203.70</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>203.70</AmountDue>
+      <Remittance>203.70</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>895004237</AccountIdentifier>
+      <BusinessName>Kemmer PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2962 PLUM LEAF CIR</StreetAddress1>
+          <City>ST PETERS</City>
+          <State>MO</State>
+          <ZIPCode>63303</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>38635.00</TaxablePayroll>
+      <GrossTaxDue>193.17</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>193.17</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>193.17</AmountDue>
+      <Remittance>193.17</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>590728435</AccountIdentifier>
+      <BusinessName>Schaden, Cole and Reichert</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>471 PLAINVIEW DR</StreetAddress1>
+          <City>EAST ALTON</City>
+          <State>IL</State>
+          <ZIPCode>62024</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>3128.40</TaxablePayroll>
+      <GrossTaxDue>15.64</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>15.64</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>15.64</AmountDue>
+      <Remittance>15.64</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>822849927</AccountIdentifier>
+      <BusinessName>Reynolds and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>754 N 68TH ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62203</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>18642.00</TaxablePayroll>
+      <GrossTaxDue>93.21</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>93.21</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>93.21</AmountDue>
+      <Remittance>93.21</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>258944108</AccountIdentifier>
+      <BusinessName>Douglas Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2536 DOUGLAS AVE</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62204</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Lavina Frami</ContactName>
+        <ContactEmailAddress>lavina.frami@douglas.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>155975.40</TaxablePayroll>
+      <GrossTaxDue>779.87</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>779.87</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>779.87</AmountDue>
+      <Remittance>779.87</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>527406378</AccountIdentifier>
+      <BusinessName>Torphy, Senger and Glover</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>725 N 32ND ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62205</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>315686.40</TaxablePayroll>
+      <GrossTaxDue>1578.43</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1578.43</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1578.43</AmountDue>
+      <Remittance>1515.29</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>922769879</AccountIdentifier>
+      <BusinessName>Lindgren PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9953 SLOANES SQ</StreetAddress1>
+          <StreetAddress2>APT D</StreetAddress2>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63134</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>309178.50</TaxablePayroll>
+      <GrossTaxDue>1545.89</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1545.89</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1545.89</AmountDue>
+      <Remittance>1545.89</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>084955753</AccountIdentifier>
+      <BusinessName>Daniel, Houlihan and Sauer</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7045 FORSYTH BLVD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63105</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>90828.40</TaxablePayroll>
+      <GrossTaxDue>454.14</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>454.14</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>454.14</AmountDue>
+      <Remittance>454.14</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>991791501</AccountIdentifier>
+      <BusinessName>Ferguson Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>473 SETON HALL CT</StreetAddress1>
+          <City>VALLEY PARK</City>
+          <State>MO</State>
+          <ZIPCode>63088</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Camden Stanton</ContactName>
+        <ContactEmailAddress>camden.stanton@ferguson.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>105484.40</TaxablePayroll>
+      <GrossTaxDue>527.42</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>527.42</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>527.42</AmountDue>
+      <Remittance>527.42</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>596322738</AccountIdentifier>
+      <BusinessName>Pfannerstill PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>838 FORT HENRY RD</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62221</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Miracle Dibbert</ContactName>
+        <ContactEmailAddress>miracle.dibbert@pfannerstill.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>0.00</TaxablePayroll>
+      <GrossTaxDue>0.00</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>0.00</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>0.00</AmountDue>
+      <Remittance>0.00</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>167660718</AccountIdentifier>
+      <BusinessName>Reilly Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3226 MICHIGAN AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63118</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>85807.50</TaxablePayroll>
+      <GrossTaxDue>429.03</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>429.03</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>429.03</AmountDue>
+      <Remittance>429.03</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>921291735</AccountIdentifier>
+      <BusinessName>Field LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7547 ELLIS AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63143</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Michaela Atkins</ContactName>
+        <ContactEmailAddress>michaela.atkins@field.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>121461.60</TaxablePayroll>
+      <GrossTaxDue>607.30</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>607.30</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>607.30</AmountDue>
+      <Remittance>607.30</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>790450074</AccountIdentifier>
+      <BusinessName>Grimes Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4128 Crane St</StreetAddress1>
+          <City>Detroit</City>
+          <State>MI</State>
+          <ZIPCode>48214</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>6685.20</TaxablePayroll>
+      <GrossTaxDue>33.42</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>33.42</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>33.42</AmountDue>
+      <Remittance>33.42</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>864317154</AccountIdentifier>
+      <BusinessName>Dietrich Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1083 N WARSON RD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63132</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>66497.60</TaxablePayroll>
+      <GrossTaxDue>332.48</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>332.48</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>332.48</AmountDue>
+      <Remittance>332.48</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>574717388</AccountIdentifier>
+      <BusinessName>Nader, White and Konopelski</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5759 MCHENRY AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63140</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>11266.50</TaxablePayroll>
+      <GrossTaxDue>56.33</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>56.33</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>56.33</AmountDue>
+      <Remittance>56.33</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>214338611</AccountIdentifier>
+      <BusinessName>Klein, Nichols and Maggio</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9560 PORT DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>23497.00</TaxablePayroll>
+      <GrossTaxDue>117.48</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>117.48</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>117.48</AmountDue>
+      <Remittance>117.48</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>330433411</AccountIdentifier>
+      <BusinessName>Legros-Bogisich</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5442 GERALDINE AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63115</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>23489.70</TaxablePayroll>
+      <GrossTaxDue>117.44</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>117.44</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>117.44</AmountDue>
+      <Remittance>110.39</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>581912400</AccountIdentifier>
+      <BusinessName>Lesch, Olson and Bogan</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>111 BLUE RIDGE DR</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62223</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>21636.50</TaxablePayroll>
+      <GrossTaxDue>108.18</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>108.18</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>108.18</AmountDue>
+      <Remittance>108.18</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>732650925</AccountIdentifier>
+      <BusinessName>Jerde, Little and Splorp</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1809 HIGH SUN DR</StreetAddress1>
+          <City>FLORISSANT</City>
+          <State>MO</State>
+          <ZIPCode>63031</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Vivien Kulas</ContactName>
+        <ContactEmailAddress>vivien.kulas@jerde.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>34318.90</TaxablePayroll>
+      <GrossTaxDue>171.59</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>171.59</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>171.59</AmountDue>
+      <Remittance>171.59</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>141766432</AccountIdentifier>
+      <BusinessName>Bean, Hessel and Bode</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4305 ST AGNES LN</StreetAddress1>
+          <City>SAINT ANN</City>
+          <State>MO</State>
+          <ZIPCode>63074</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>109517.90</TaxablePayroll>
+      <GrossTaxDue>547.58</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>547.58</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>547.58</AmountDue>
+      <Remittance>547.58</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>956655971</AccountIdentifier>
+      <BusinessName>West Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9023 PILOT AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>109719.90</TaxablePayroll>
+      <GrossTaxDue>548.59</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>548.59</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>548.59</AmountDue>
+      <Remittance>548.59</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>274921795</AccountIdentifier>
+      <BusinessName>Rempel, Corkery and Wilderman</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2340 ENTITY AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63114</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>33177.90</TaxablePayroll>
+      <GrossTaxDue>165.88</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>165.88</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>165.88</AmountDue>
+      <Remittance>165.88</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>287191555</AccountIdentifier>
+      <BusinessName>Rowe, Koelpin and Abernathy</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4002 ESSELDALE DR</StreetAddress1>
+          <City>SAINT ANN</City>
+          <State>MO</State>
+          <ZIPCode>63074</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>220630.80</TaxablePayroll>
+      <GrossTaxDue>1103.15</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1103.15</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1103.15</AmountDue>
+      <Remittance>1103.15</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>914890095</AccountIdentifier>
+      <BusinessName>Purdy, Bayer and Hernandez</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6711 PAGE AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63133</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>17027.60</TaxablePayroll>
+      <GrossTaxDue>85.13</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>85.13</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>85.13</AmountDue>
+      <Remittance>85.13</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>812868199</AccountIdentifier>
+      <BusinessName>Ritchie, Dickens and Labadie</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>12 PRAIRIE LAKE CT</StreetAddress1>
+          <City>WENTZVILLE</City>
+          <State>MO</State>
+          <ZIPCode>63348</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>91140.40</TaxablePayroll>
+      <GrossTaxDue>455.70</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>455.70</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>455.70</AmountDue>
+      <Remittance>455.70</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>889224521</AccountIdentifier>
+      <BusinessName>Bernier PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>146 JEFFERSON AVE</StreetAddress1>
+          <City>VALLEY PARK</City>
+          <State>MO</State>
+          <ZIPCode>63088</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>665950.00</TaxablePayroll>
+      <GrossTaxDue>3329.75</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>3329.75</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>3329.75</AmountDue>
+      <Remittance>3329.75</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>521450217</AccountIdentifier>
+      <BusinessName>Langosh, Strosin and Champlin</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1692 SHERWOOD FOREST DR</StreetAddress1>
+          <City>FLORISSANT</City>
+          <State>MO</State>
+          <ZIPCode>63031</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>49003.90</TaxablePayroll>
+      <GrossTaxDue>245.01</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>245.01</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>245.01</AmountDue>
+      <Remittance>245.01</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>454362466</AccountIdentifier>
+      <BusinessName>Romaguera Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>604 BETHEL MINE RD</StreetAddress1>
+          <City>CASEYVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62232</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>2971.30</TaxablePayroll>
+      <GrossTaxDue>14.85</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>14.85</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>14.85</AmountDue>
+      <Remittance>14.85</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>097696061</AccountIdentifier>
+      <BusinessName>Bergnaum-Douglas</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1503 CAPER WOOD CT</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63021</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Keegan O'Connell</ContactName>
+        <ContactEmailAddress>keegan.o'connell@bergnaumdouglas.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>56177.40</TaxablePayroll>
+      <GrossTaxDue>280.88</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>280.88</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>280.88</AmountDue>
+      <Remittance>280.88</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>071839840</AccountIdentifier>
+      <BusinessName>Sauer LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9142 CORAL DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>434846.40</TaxablePayroll>
+      <GrossTaxDue>2174.23</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>2174.23</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>2174.23</AmountDue>
+      <Remittance>2174.23</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>350092972</AccountIdentifier>
+      <BusinessName>Hintz, Brakus and Hintz</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9700 LORNA LN</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63136</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>143289.30</TaxablePayroll>
+      <GrossTaxDue>716.44</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>716.44</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>716.44</AmountDue>
+      <Remittance>716.44</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>774695885</AccountIdentifier>
+      <BusinessName>Koepp, Mueller and Paucek</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4232 N FLORISSANT AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63107</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Humberto Aufderhar</ContactName>
+        <ContactEmailAddress>humberto.aufderhar@koepp.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(450) 438-5799</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>609420.00</TaxablePayroll>
+      <GrossTaxDue>3047.10</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>3047.10</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>3047.10</AmountDue>
+      <Remittance>3047.10</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>60649317416</AccountIdentifier>
+      <BusinessName>Konopelski LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3134 ELSWORTH PL</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63121</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Chaz Reynolds</ContactName>
+        <ContactEmailAddress>chaz.reynolds@konopelski.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(409) 696-9700</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>43512.00</TaxablePayroll>
+      <GrossTaxDue>217.56</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>217.56</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>217.56</AmountDue>
+      <Remittance>217.56</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>412825054</AccountIdentifier>
+      <BusinessName>Mueller, Mohr and Mueller</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>6463 SCANLAN AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63139</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>331293.60</TaxablePayroll>
+      <GrossTaxDue>1656.46</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1656.46</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1656.46</AmountDue>
+      <Remittance>1656.46</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>282736454</AccountIdentifier>
+      <BusinessName>Goodwin PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2333 SHANNON AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63136</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>64961.40</TaxablePayroll>
+      <GrossTaxDue>324.80</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>324.80</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>324.80</AmountDue>
+      <Remittance>321.55</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>514402201</AccountIdentifier>
+      <BusinessName>Bashirian-McKenzie</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>138 CARMEL WOODS DR</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63021</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>279587.00</TaxablePayroll>
+      <GrossTaxDue>1397.93</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1397.93</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1397.93</AmountDue>
+      <Remittance>1397.93</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>812021161</AccountIdentifier>
+      <BusinessName>Gerlach, Flatley and Kuhic</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>901 FROST AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63135</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Carrie Chirp</ContactName>
+        <ContactEmailAddress>carrie.chirp@gerlach.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(401) 557-6334</PhoneNumber>
+          <PhoneNumberExtension>x5761</PhoneNumberExtension>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>9587.40</TaxablePayroll>
+      <GrossTaxDue>47.93</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>47.93</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>47.93</AmountDue>
+      <Remittance>47.93</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>092552625</AccountIdentifier>
+      <BusinessName>Ferry Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>17 ESTATES VIEW DR</StreetAddress1>
+          <City>FAIRVIEW HEIGHTS</City>
+          <State>IL</State>
+          <ZIPCode>62208</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>105633.80</TaxablePayroll>
+      <GrossTaxDue>528.16</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>528.16</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>528.16</AmountDue>
+      <Remittance>507.03</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>167747814</AccountIdentifier>
+      <BusinessName>Price Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>15644 HEATHERCROFT DR</StreetAddress1>
+          <City>CHESTERFIELD</City>
+          <State>MO</State>
+          <ZIPCode>63017</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>74396.30</TaxablePayroll>
+      <GrossTaxDue>371.98</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>371.98</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>371.98</AmountDue>
+      <Remittance>371.98</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>369969052</AccountIdentifier>
+      <BusinessName>Atkinson, Satterfield and Hudson</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2049 BLENDON PL</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63143</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>17990.10</TaxablePayroll>
+      <GrossTaxDue>89.95</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>89.95</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>89.95</AmountDue>
+      <Remittance>89.95</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>475553859</AccountIdentifier>
+      <BusinessName>Pouros Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>222 SORRENTO LN</StreetAddress1>
+          <City>WENTZVILLE</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>712071.00</TaxablePayroll>
+      <GrossTaxDue>3560.35</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>3560.35</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>3560.35</AmountDue>
+      <Remittance>3417.93</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>640856022</AccountIdentifier>
+      <BusinessName>Mitchell, Trantow and Mueller</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>801 NANDINA GREEN</StreetAddress1>
+          <City>OFALLON</City>
+          <State>IL</State>
+          <ZIPCode>62269</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>273968.00</TaxablePayroll>
+      <GrossTaxDue>1369.84</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1369.84</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1369.84</AmountDue>
+      <Remittance>1369.84</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>926686116</AccountIdentifier>
+      <BusinessName>Botsford, Zboncak and Bruen</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1324 BEGONIA DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Darien Nitzsche</ContactName>
+        <ContactEmailAddress>darien.nitzsche@botsford.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>66854.70</TaxablePayroll>
+      <GrossTaxDue>334.27</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>334.27</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>334.27</AmountDue>
+      <Remittance>334.27</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>370337125</AccountIdentifier>
+      <BusinessName>Zboncak Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>311 S HARVEY AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63135</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>211224.40</TaxablePayroll>
+      <GrossTaxDue>1056.12</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1056.12</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1056.12</AmountDue>
+      <Remittance>1056.12</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>394677177</AccountIdentifier>
+      <BusinessName>Schuster-Dickens</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>107 S 37TH ST</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62226</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>194302.70</TaxablePayroll>
+      <GrossTaxDue>971.51</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>971.51</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>971.51</AmountDue>
+      <Remittance>971.51</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>165449282</AccountIdentifier>
+      <BusinessName>D'Amore, Schmitt and Eichmann</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2829 WOODBRIDGE ESTATES DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63129</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Nellie Monahan</ContactName>
+        <ContactEmailAddress>nellie.monahan@damore.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>48814.50</TaxablePayroll>
+      <GrossTaxDue>244.07</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>244.07</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>244.07</AmountDue>
+      <Remittance>244.07</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>150488340</AccountIdentifier>
+      <BusinessName>Zieme Inc</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1341 N 31ST ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62204</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Isabelle Grant</ContactName>
+        <ContactEmailAddress>isabelle.grant@zieme.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(403) 322-6131</PhoneNumber>
+          <PhoneNumberExtension>x8651</PhoneNumberExtension>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>197267.70</TaxablePayroll>
+      <GrossTaxDue>986.33</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>986.33</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>986.33</AmountDue>
+      <Remittance>986.33</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>348498236</AccountIdentifier>
+      <BusinessName>Lobster-Bernhard</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>157 PETITE ROYALE CT</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63141</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>339192.00</TaxablePayroll>
+      <GrossTaxDue>1695.96</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1695.96</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1695.96</AmountDue>
+      <Remittance>1695.96</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>937283464</AccountIdentifier>
+      <BusinessName>Zieme and Sons</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>409 ZIERCHER ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63132</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Baby Hartmann</ContactName>
+        <ContactEmailAddress>baby.hartmann@zieme.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>0.00</TaxablePayroll>
+      <GrossTaxDue>0.00</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>0.00</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>0.00</AmountDue>
+      <Remittance>0.00</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>43627499482</AccountIdentifier>
+      <BusinessName>Miscovic-Cummings</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1285 ST FRANCOIS ST</StreetAddress1>
+          <City>FLORISSANT</City>
+          <State>MO</State>
+          <ZIPCode>63031</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>67057.90</TaxablePayroll>
+      <GrossTaxDue>335.28</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>335.28</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>335.28</AmountDue>
+      <Remittance>335.28</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>376826292</AccountIdentifier>
+      <BusinessName>Durgan-Ankunding</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>725 JOHN LINN PL</StreetAddress1>
+          <City>WELDON SPRING</City>
+          <State>MO</State>
+          <ZIPCode>63304</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Triston Harvey</ContactName>
+        <ContactEmailAddress>triston.harvey@durganankunding.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>48002.00</TaxablePayroll>
+      <GrossTaxDue>240.01</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>240.01</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>240.01</AmountDue>
+      <Remittance>240.01</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>152395750</AccountIdentifier>
+      <BusinessName>Kuhlman, Prosacco and Cruickshank</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>8 N EDISON ST</StreetAddress1>
+          <City>FREEBURG</City>
+          <State>IL</State>
+          <ZIPCode>62243</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>144778.00</TaxablePayroll>
+      <GrossTaxDue>723.89</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>723.89</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>723.89</AmountDue>
+      <Remittance>723.89</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>104708523</AccountIdentifier>
+      <BusinessName>Bogisich Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3060 POSTPORT LN</StreetAddress1>
+          <City>MARYLAND HEIGHTS</City>
+          <State>MO</State>
+          <ZIPCode>63043</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Ryleigh Greenfelder</ContactName>
+        <ContactEmailAddress>ryleigh.greenfelder@bogisich.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(645) 976-9733</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>31872.00</TaxablePayroll>
+      <GrossTaxDue>159.36</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>159.36</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>159.36</AmountDue>
+      <Remittance>159.36</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>501148375</AccountIdentifier>
+      <BusinessName>Bergstrom-Von</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3653 ST BRIDGET LN</StreetAddress1>
+          <City>SAINT ANN</City>
+          <State>MO</State>
+          <ZIPCode>63074</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>205653.00</TaxablePayroll>
+      <GrossTaxDue>1028.26</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1028.26</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1028.26</AmountDue>
+      <Remittance>1028.26</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>316873753</AccountIdentifier>
+      <BusinessName>Hilll, Tillman and Wilderman</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4210 N 22ND ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63107</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Willa Witting</ContactName>
+        <ContactEmailAddress>willa.witting@hilll.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(910) 695-5977</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>4368.60</TaxablePayroll>
+      <GrossTaxDue>21.84</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>21.84</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>21.84</AmountDue>
+      <Remittance>21.84</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>61030975609</AccountIdentifier>
+      <BusinessName>Haley Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>18499 US HIGHWAY 66 ST</StreetAddress1>
+          <City>PACIFIC</City>
+          <State>MO</State>
+          <ZIPCode>63069</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Muhammad Schulist</ContactName>
+        <ContactEmailAddress>muhammad.schulist@haley.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>49824.80</TaxablePayroll>
+      <GrossTaxDue>249.12</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>249.12</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>249.12</AmountDue>
+      <Remittance>249.12</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>727721028</AccountIdentifier>
+      <BusinessName>Gardener-Abshire</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9440 W MAIN ST</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62223</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Alda Flatley</ContactName>
+        <ContactEmailAddress>alda.flatley@gardenerabshire.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(286) 560-9287</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>true</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>66055.00</TaxablePayroll>
+      <GrossTaxDue>330.27</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>330.27</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>330.27</AmountDue>
+      <Remittance>330.27</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>892752828</AccountIdentifier>
+      <BusinessName>Rodriguez-Smith</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9049 MIDDLEWOOD CT</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63127</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>91254.40</TaxablePayroll>
+      <GrossTaxDue>456.27</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>456.27</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>456.27</AmountDue>
+      <Remittance>456.27</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>765145284</AccountIdentifier>
+      <BusinessName>Ledner, Cassin and Dibbert</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>400 JUNCTION DR</StreetAddress1>
+          <City>GLEN CARBON</City>
+          <State>IL</State>
+          <ZIPCode>62034</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>111169.80</TaxablePayroll>
+      <GrossTaxDue>555.84</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>555.84</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>555.84</AmountDue>
+      <Remittance>555.84</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>201844133</AccountIdentifier>
+      <BusinessName>Altenwerth PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>502 LINDENWOOD DR</StreetAddress1>
+          <City>TROY</City>
+          <State>IL</State>
+          <ZIPCode>62294</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Emma Herzog</ContactName>
+        <ContactEmailAddress>emma.herzog@altenwerth.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>65247.50</TaxablePayroll>
+      <GrossTaxDue>326.23</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>326.23</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>326.23</AmountDue>
+      <Remittance>326.23</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>776410608</AccountIdentifier>
+      <BusinessName>Olson-Bergstrom</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>2760 MCKNIGHT CROSSING CT</StreetAddress1>
+          <StreetAddress2>UNIT 214</StreetAddress2>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63124</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Aglae Kozey</ContactName>
+        <ContactEmailAddress>aglae.kozey@olsonbergstrom.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>42812.00</TaxablePayroll>
+      <GrossTaxDue>214.06</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>214.06</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>214.06</AmountDue>
+      <Remittance>214.06</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>180076008</AccountIdentifier>
+      <BusinessName>Jaskolski, Rippin and Reichel</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>332 E JEFFERSON AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63122</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>113721.30</TaxablePayroll>
+      <GrossTaxDue>568.60</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>568.60</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>568.60</AmountDue>
+      <Remittance>568.60</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>267458452</AccountIdentifier>
+      <BusinessName>Bode, Stiedemann and Walker</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9028 ARGYLE AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63114</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>true</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>15580.50</TaxablePayroll>
+      <GrossTaxDue>77.90</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>77.90</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>77.90</AmountDue>
+      <Remittance>77.90</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>948937718</AccountIdentifier>
+      <BusinessName>Powlowski-Schuppe</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1344 MAGNOLIA MANOR CT</StreetAddress1>
+          <City>ST PETERS</City>
+          <State>MO</State>
+          <ZIPCode>63303</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Alfred Gusikowski</ContactName>
+        <ContactEmailAddress>alfred.gusikowski@powlowskischuppe.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>0</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>120882.00</TaxablePayroll>
+      <GrossTaxDue>604.41</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>604.41</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>604.41</AmountDue>
+      <Remittance>604.41</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>480134828</AccountIdentifier>
+      <BusinessName>Rowe Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>352 ST LAWRENCE DR</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63021</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Gerry Schamberger</ContactName>
+        <ContactEmailAddress>gerry.schamberger@rowe.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(343) 879-3408</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>0</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>144966.20</TaxablePayroll>
+      <GrossTaxDue>724.83</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>724.83</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>724.83</AmountDue>
+      <Remittance>724.83</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>177369931</AccountIdentifier>
+      <BusinessName>Adams Group</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4316 DELOR ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63116</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>274587.60</TaxablePayroll>
+      <GrossTaxDue>1372.93</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1372.93</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1372.93</AmountDue>
+      <Remittance>1372.93</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>757958420</AccountIdentifier>
+      <BusinessName>Bernier, Mertz and Raynor</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1400 WIBRACHT PL</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63132</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>35036.40</TaxablePayroll>
+      <GrossTaxDue>175.18</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>175.18</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>175.18</AmountDue>
+      <Remittance>175.18</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>539485201</AccountIdentifier>
+      <BusinessName>Price, Bartoletti and Farrar</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1048 BRIDLEWOOD VALLEY PT</StreetAddress1>
+          <City>HIGH RIDGE</City>
+          <State>MO</State>
+          <ZIPCode>63049</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>1</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>3186.50</TaxablePayroll>
+      <GrossTaxDue>15.93</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>15.93</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>15.93</AmountDue>
+      <Remittance>15.93</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>674627645</AccountIdentifier>
+      <BusinessName>Ward-Cronin</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>7219 LINDELL BLVD</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63130</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Queenie Hodkiewicz</ContactName>
+        <ContactEmailAddress>queenie.hodkiewicz@wardcronin.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>1</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>158439.00</TaxablePayroll>
+      <GrossTaxDue>792.19</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>792.19</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>792.19</AmountDue>
+      <Remittance>792.19</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>989906281</AccountIdentifier>
+      <BusinessName>Daniel-Sucher</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>506 KINGSTON DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63125</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Mac Medhurst</ContactName>
+        <ContactEmailAddress>mac.medhurst@danielsucher.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>10922.80</TaxablePayroll>
+      <GrossTaxDue>54.61</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>54.61</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>54.61</AmountDue>
+      <Remittance>54.61</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>033514384</AccountIdentifier>
+      <BusinessName>Barrel-Roberts</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1435 ANDREW DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63122</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>3144.00</TaxablePayroll>
+      <GrossTaxDue>15.72</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>15.72</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>15.72</AmountDue>
+      <Remittance>15.72</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>601900959</AccountIdentifier>
+      <BusinessName>Gerhold-Bergnaum</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5246 HOLLOW WOOD CT</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63128</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>127527.20</TaxablePayroll>
+      <GrossTaxDue>637.63</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>637.63</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>637.63</AmountDue>
+      <Remittance>637.63</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>898269569</AccountIdentifier>
+      <BusinessName>Nitzsche, Schinner and Denny</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>342 COUNTRY CLUB DR</StreetAddress1>
+          <City>BALLWIN</City>
+          <State>MO</State>
+          <ZIPCode>63011</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>325788.00</TaxablePayroll>
+      <GrossTaxDue>1628.94</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1628.94</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1628.94</AmountDue>
+      <Remittance>1628.94</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>073092519</AccountIdentifier>
+      <BusinessName>Marks, Daniel and Cormier</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>539 MONROE ST</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63301</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>72891.50</TaxablePayroll>
+      <GrossTaxDue>364.45</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>364.45</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>364.45</AmountDue>
+      <Remittance>342.58</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>942715895</AccountIdentifier>
+      <BusinessName>Klocko-Hodkiewicz</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>418 S 45TH ST</StreetAddress1>
+          <City>EAST SAINT LOUIS</City>
+          <State>IL</State>
+          <ZIPCode>62207</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>37701.40</TaxablePayroll>
+      <GrossTaxDue>188.50</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>188.50</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>188.50</AmountDue>
+      <Remittance>188.50</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>71347891319</AccountIdentifier>
+      <BusinessName>Senger-Wiza</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>515 EAST DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63130</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Jaron Zimmer</ContactName>
+        <ContactEmailAddress>jaron.zimmer@sengerwiza.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(281) 231-1786</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>137643.60</TaxablePayroll>
+      <GrossTaxDue>688.21</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>688.21</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>688.21</AmountDue>
+      <Remittance>688.21</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>274613699</AccountIdentifier>
+      <BusinessName>Will Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1903 DONA JANE DR</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63366</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Howell Lynch</ContactName>
+        <ContactEmailAddress>howell.lynch@will.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(314) 323-7712</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>280584.40</TaxablePayroll>
+      <GrossTaxDue>1402.92</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1402.92</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1402.92</AmountDue>
+      <Remittance>1388.89</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>951997647</AccountIdentifier>
+      <BusinessName>Davis Ltd</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>3221 ROAN HILL DR</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62221</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>233217.60</TaxablePayroll>
+      <GrossTaxDue>1166.08</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1166.08</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1166.08</AmountDue>
+      <Remittance>1166.08</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>802562228</AccountIdentifier>
+      <BusinessName>Kiehn PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>9911 KENNERLY RD</StreetAddress1>
+          <StreetAddress2>SUITE E</StreetAddress2>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63128</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>329625.10</TaxablePayroll>
+      <GrossTaxDue>1648.12</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1648.12</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1648.12</AmountDue>
+      <Remittance>1648.12</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>423772557</AccountIdentifier>
+      <BusinessName>Zemlak PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>1434 WOODHUE DR</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63126</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>1</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>79604.20</TaxablePayroll>
+      <GrossTaxDue>398.02</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>398.02</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>398.02</AmountDue>
+      <Remittance>374.13</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>667786699</AccountIdentifier>
+      <BusinessName>Quapp-Bartell</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>5460 POTOMAC ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63139</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>0.00</TaxablePayroll>
+      <GrossTaxDue>0.00</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>0.00</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>0.00</AmountDue>
+      <Remittance>0.00</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>308840129</AccountIdentifier>
+      <BusinessName>Breitenberg PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4247 ARCO AV</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63110</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>32716.50</TaxablePayroll>
+      <GrossTaxDue>163.58</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>163.58</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>163.58</AmountDue>
+      <Remittance>163.58</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>816481572</AccountIdentifier>
+      <BusinessName>Metz-Kirlin</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4128 TESSON ST</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63123</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>397192.50</TaxablePayroll>
+      <GrossTaxDue>1985.96</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1985.96</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1985.96</AmountDue>
+      <Remittance>1985.96</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>439403317</AccountIdentifier>
+      <BusinessName>Auer PLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>336 KAREN ST</StreetAddress1>
+          <City>ST CHARLES</City>
+          <State>MO</State>
+          <ZIPCode>63301</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Giovani Berge</ContactName>
+        <ContactEmailAddress>giovani.berge@auer.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(209) 619-1702</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>72733.20</TaxablePayroll>
+      <GrossTaxDue>363.66</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>363.66</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>363.66</AmountDue>
+      <Remittance>352.75</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>711606530</AccountIdentifier>
+      <BusinessName>Benihana, Gerlach and Larson</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>305 WALLER AVE</StreetAddress1>
+          <City>SAINT LOUIS</City>
+          <State>MO</State>
+          <ZIPCode>63125</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>0</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>248628.90</TaxablePayroll>
+      <GrossTaxDue>1243.14</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>1243.14</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>1243.14</AmountDue>
+      <Remittance>1243.14</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>420738289</AccountIdentifier>
+      <BusinessName>Kuhic-Legros</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4023 HAUDRICH RD</StreetAddress1>
+          <City>WATERLOO</City>
+          <State>IL</State>
+          <ZIPCode>62298</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>true</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>144106.60</TaxablePayroll>
+      <GrossTaxDue>720.53</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>720.53</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>720.53</AmountDue>
+      <Remittance>720.53</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>517664383</AccountIdentifier>
+      <BusinessName>Konopelski-Cormier</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>4725 ALBY RD</StreetAddress1>
+          <City>GODFREY</City>
+          <State>IL</State>
+          <ZIPCode>62035</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Louisa Marvin</ContactName>
+        <ContactEmailAddress>louisa.marvin@konopelskicormier.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(945) 953-9642</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>0.00</TaxablePayroll>
+      <GrossTaxDue>0.00</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>0.00</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>0.00</AmountDue>
+      <Remittance>0.00</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>783406298</AccountIdentifier>
+      <BusinessName>Altenwerth-Bruen</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>633 TILLOTSON ST</StreetAddress1>
+          <City>COLLINSVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62234</ZIPCode>
+        </USAddress>
+      </Address>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>511769.90</TaxablePayroll>
+      <GrossTaxDue>2558.84</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>2558.84</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>2558.84</AmountDue>
+      <Remittance>2558.84</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>223624325</AccountIdentifier>
+      <BusinessName>Welch-Feil</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>605 S ILLINOIS ST</StreetAddress1>
+          <City>BELLEVILLE</City>
+          <State>IL</State>
+          <ZIPCode>62220</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Yoshiko Cremin</ContactName>
+        <ContactEmailAddress>yoshiko.cremin@welchfeil.com</ContactEmailAddress>
+        <ContactPhoneNumber>
+          <PhoneNumber>(940) 851-7799</PhoneNumber>
+        </ContactPhoneNumber>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>141046.50</TaxablePayroll>
+      <GrossTaxDue>705.23</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>705.23</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>705.23</AmountDue>
+      <Remittance>705.23</Remittance>
+    </ReturnLiability>
+  </STLP10>
+  <STLP10>
+    <ReturnHeader>
+      <AccountIdentifier>864025326</AccountIdentifier>
+      <BusinessName>DuBuque LLC</BusinessName>
+      <Address>
+        <USAddress>
+          <StreetAddress1>221 WYNDTRACE CT</StreetAddress1>
+          <City>OFALLON</City>
+          <State>MO</State>
+          <ZIPCode>63367</ZIPCode>
+        </USAddress>
+      </Address>
+      <BusinessContact>
+        <ContactName>Darrick Doyle</ContactName>
+        <ContactEmailAddress>darrick.doyle@dubuque.com</ContactEmailAddress>
+      </BusinessContact>
+      <AddressChange>false</AddressChange>
+      <AmendedReturn>false</AmendedReturn>
+      <FinalReturn>false</FinalReturn>
+    </ReturnHeader>
+    <ReturnLiability>
+      <FilingPeriod>2026-09-30</FilingPeriod>
+      <TaxablePayroll>1994.80</TaxablePayroll>
+      <GrossTaxDue>9.97</GrossTaxDue>
+      <PriorPayments>0</PriorPayments>
+      <NetTaxDue>9.97</NetTaxDue>
+      <PenaltyDue>0</PenaltyDue>
+      <InterestDue>0</InterestDue>
+      <AmountDue>9.97</AmountDue>
+      <Remittance>9.97</Remittance>
+    </ReturnLiability>
+  </STLP10>
+</STLW10P10Batch>
